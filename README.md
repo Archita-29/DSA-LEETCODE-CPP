@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/0695-max-area-of-island) |
 | [0821-shortest-distance-to-a-character](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/0821-shortest-distance-to-a-character) |
 | [0848-shifting-letters](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/0848-shifting-letters) |
+| [0860-lemonade-change](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/0860-lemonade-change) |
 | [1020-number-of-enclaves](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/1020-number-of-enclaves) |
 | [1140-stone-game-ii](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/1140-stone-game-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/1202-smallest-string-with-swaps) |
@@ -141,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0135-candy](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/0135-candy) |
 | [0455-assign-cookies](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/0455-assign-cookies) |
+| [0860-lemonade-change](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/0860-lemonade-change) |
 | [1386-cinema-seat-allocation](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/1386-cinema-seat-allocation) |
 | [1927-sum-game](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/1927-sum-game) |
 | [2029-stone-game-ix](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/2029-stone-game-ix) |
