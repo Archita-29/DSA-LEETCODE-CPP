@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/0016-3sum-closest) |
 | [0045-jump-game-ii](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/0055-jump-game) |
+| [0057-insert-interval](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/0057-insert-interval) |
 | [0066-plus-one](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/0066-plus-one) |
 | [0135-candy](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/0135-candy) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
