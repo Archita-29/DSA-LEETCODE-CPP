@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0057-insert-interval](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/0057-insert-interval) |
 | [0066-plus-one](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/0066-plus-one) |
 | [0135-candy](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/0135-candy) |
+| [0435-non-overlapping-intervals](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/0435-non-overlapping-intervals) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0455-assign-cookies](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/0455-assign-cookies) |
@@ -157,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/0055-jump-game) |
 | [0135-candy](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/0135-candy) |
+| [0435-non-overlapping-intervals](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/0455-assign-cookies) |
 | [0678-valid-parenthesis-string](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/0678-valid-parenthesis-string) |
 | [0860-lemonade-change](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/0860-lemonade-change) |
@@ -298,6 +300,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/0096-unique-binary-search-trees) |
 | [0115-distinct-subsequences](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/0115-distinct-subsequences) |
+| [0435-non-overlapping-intervals](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/0435-non-overlapping-intervals) |
 | [0678-valid-parenthesis-string](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/0678-valid-parenthesis-string) |
 | [1140-stone-game-ii](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/1140-stone-game-ii) |
 | [1510-stone-game-iv](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/1510-stone-game-iv) |
@@ -348,6 +351,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/0016-3sum-closest) |
+| [0435-non-overlapping-intervals](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/0455-assign-cookies) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/0628-maximum-product-of-three-numbers) |
 | [1202-smallest-string-with-swaps](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/1202-smallest-string-with-swaps) |
