@@ -1,16 +1,27 @@
 class Solution {
 public:
-    void dfs(int currentRoom,const vector<vector<int>>& rooms,unordered_set<int>& visited){
-        visited.insert(currentRoom);
-        for(int key:rooms[currentRoom]){
-            if(visited.find(key)==visited.end()){
-                dfs(key,rooms,visited);
+// BFS APPROACH
+    bool canVisitAllRooms(vector<vector<int>>& rooms) {
+        int n=rooms.size();
+        vector<bool>visited(n,false);
+        queue<int>q;
+
+        visited[0]=true;
+        int visitedCount=1;
+        q.push(0);
+
+        while(!q.empty()){
+            int curr=q.front();
+            q.pop();
+
+            for(int key:rooms[curr]){
+                if(!visited[key]){
+                    visited[key]=true;
+                    visitedCount++;
+                    q.push(key);
+                }
             }
         }
-    }
-    bool canVisitAllRooms(vector<vector<int>>& rooms) {
-        unordered_set<int>visited;
-        dfs(0,rooms,visited);
-        return visited.size()==rooms.size();
+        return visitedCount==n;
     }
 };
