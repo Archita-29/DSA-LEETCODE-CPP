@@ -1,27 +1,23 @@
 class Solution {
 public:
-// BFS APPROACH
+// DFS APPROACH
+    void dfs(int src,vector<vector<int>>&rooms,vector<bool>& visited){
+        visited[src]=true;
+        for(int neigh:rooms[src]){
+            if(!visited[neigh]){
+                dfs(neigh,rooms,visited);
+            }
+        }
+    }
     bool canVisitAllRooms(vector<vector<int>>& rooms) {
         int n=rooms.size();
         vector<bool>visited(n,false);
-        queue<int>q;
-
-        visited[0]=true;
-        int visitedCount=1;
-        q.push(0);
-
-        while(!q.empty()){
-            int curr=q.front();
-            q.pop();
-
-            for(int key:rooms[curr]){
-                if(!visited[key]){
-                    visited[key]=true;
-                    visitedCount++;
-                    q.push(key);
-                }
+        dfs(0,rooms,visited);
+        for(int i=0;i<n;i++){
+            if(!visited[i]){
+                return false;
             }
         }
-        return visitedCount==n;
+        return true;
     }
 };
