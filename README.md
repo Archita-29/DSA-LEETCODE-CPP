@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0455-assign-cookies](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/0455-assign-cookies) |
 | [0821-shortest-distance-to-a-character](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/0821-shortest-distance-to-a-character) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [2856-minimum-array-length-after-pair-removals](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/2856-minimum-array-length-after-pair-removals) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/2301-match-substring-after-replacement) |
 | [2381-shifting-letters-ii](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/2381-shifting-letters-ii) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -170,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2141-maximum-running-time-of-n-computers](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/2141-maximum-running-time-of-n-computers) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2856-minimum-array-length-after-pair-removals](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/2856-minimum-array-length-after-pair-removals) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
@@ -336,6 +339,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1872-stone-game-viii](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/1872-stone-game-viii) |
 | [2256-minimum-average-difference](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/2256-minimum-average-difference) |
 | [2381-shifting-letters-ii](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/2381-shifting-letters-ii) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [3903-smallest-stable-index-i](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/3904-smallest-stable-index-ii) |
 ## Game Theory
@@ -364,6 +368,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/1202-smallest-string-with-swaps) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2141-maximum-running-time-of-n-computers](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/2141-maximum-running-time-of-n-computers) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -600,4 +605,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/1373-maximum-sum-bst-in-binary-tree) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 <!---LeetCode Topics End-->
