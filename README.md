@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2089-find-target-indices-after-sorting-array](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/2097-valid-arrangement-of-pairs) |
+| [2104-sum-of-subarray-ranges](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/2104-sum-of-subarray-ranges) |
 | [2141-maximum-running-time-of-n-computers](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/2141-maximum-running-time-of-n-computers) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2256-minimum-average-difference](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/2256-minimum-average-difference) |
@@ -505,6 +506,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/0678-valid-parenthesis-string) |
 | [0897-increasing-order-search-tree](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/0897-increasing-order-search-tree) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
+| [2104-sum-of-subarray-ranges](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/2104-sum-of-subarray-ranges) |
 | [2211-count-collisions-on-a-road](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/2211-count-collisions-on-a-road) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
@@ -619,4 +621,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/Archita-29/DSA-LEETCODE-CPP/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
