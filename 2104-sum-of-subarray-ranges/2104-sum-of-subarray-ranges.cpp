@@ -2,17 +2,27 @@ class Solution {
 public:
     long long subArrayRanges(vector<int>& nums) {
         int n=nums.size();
-        long long total=0;
-        for(int i=0;i<n;i++){
-            int minVal=nums[i];
-            int maxVal=nums[i];
-
-            for(int j=i+1;j<n;j++){
-                minVal=min(minVal,nums[j]);
-                maxVal=max(maxVal,nums[j]);
-                total+=(long long)(maxVal-minVal);
+        long long totalSum=0;
+        stack<int>s;
+        for(int i=0;i<=n;i++){
+            while(!s.empty() && (i==n || nums[s.top()]<=nums[i])){
+                int cur=s.top();
+                s.pop();
+                int left=s.empty()?-1:s.top();
+                totalSum+=(long long)nums[cur]*(cur-left)*(i-cur);
             }
+            s.push(i);
         }
-        return total;
+        while(!s.empty()) s.pop();
+        for(int i=0;i<=n;i++){
+            while(!s.empty() && (i==n || nums[s.top()]>=nums[i])){
+                int cur=s.top();
+                s.pop();
+                int left=s.empty()?-1:s.top();
+                totalSum-=(long long)nums[cur]*(cur-left)*(i-cur);
+            }
+            s.push(i);
+        }
+        return totalSum;
     }
 };
