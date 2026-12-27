@@ -11,7 +11,7 @@ public:
             case 'M':return 1000;
             default:return 0;
         }
-    } 
+    }
     int romanToInt(string s) {
         int n=s.size();
         int total=value(s[n-1]);
