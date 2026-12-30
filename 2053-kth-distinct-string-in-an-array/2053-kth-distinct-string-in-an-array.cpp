@@ -9,9 +9,9 @@ public:
         for(const string& s:arr){
             if(freq[s]==1){
                 distinctCount++;
-                if(distinctCount==k){
-                    return s;
-                }
+            }
+            if(distinctCount==k){
+                return s;
             }
         }
         return "";
